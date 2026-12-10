@@ -1,0 +1,27 @@
+GameProject {
+ ID "CTG_ACM_Vehicles_US"
+ GUID "6AF881865D165562"
+ TITLE "CTG - ACM Vehicles to US"
+ Dependencies {
+  "58D0FB3206B6F859"
+  "6A511B90AD091739"
+  "6A164216308C7B56"
+  "69880EA63E93488C"
+  "696A24547097117C"
+  "6ABA1499A06A4917"
+ }
+ Configurations {
+  GameProjectConfig PC {
+  }
+  GameProjectConfig XBOX_ONE {
+  }
+  GameProjectConfig XBOX_SERIES {
+  }
+  GameProjectConfig PS4 {
+  }
+  GameProjectConfig PS5 {
+  }
+  GameProjectConfig HEADLESS {
+  }
+ }
+}
